@@ -1,8 +1,7 @@
 # Kotlin Dynamic Repository
 
 - This repository contains the coursework assignments for the **Repository Pattern implementation in Kotlin**, evolving from reflection-based repositories to dynamically generated ones, and finally to lazy query execution.
-- Done with two group mates.
-- 
+
 ## 📂 Structure
 
 - **Assignment 1 – RepositoryReflect (Reflection-based)**
